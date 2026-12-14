@@ -3,7 +3,7 @@
  * Plugin Name: morkva Nova Post Integration
  * Plugin URI: https://morkva.co.ua/
  * Description: Nova Post
- * Version: 0.4.1
+ * Version: 0.5.0
  * Author: MORKVA
  * Text Domain: mrkv-nova-post
  * Domain Path: /i18n/
