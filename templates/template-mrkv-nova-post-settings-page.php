@@ -235,7 +235,7 @@
 						<input style="width: 100%; max-width: 100%;" id="mrkv_nova_delivery_sender_address" type="text" name="mrkv_nova_delivery[sender_address]" value="<?php echo $data; ?>">
 						<input id="mrkv_nova_delivery_division_id" type="hidden" name="mrkv_nova_delivery[division_id]" value="<?php echo $division_id; ?>">
 					</div>
-					<h3><img src="<?php echo MRKV_UA_SHIPPING_ASSETS_URL . '/images/global/tuning-icon.svg'; ?>" alt="Shipment" title="Shipment"><?php echo __('Shipment', 'mrkv-nova-post'); ?></h3>
+					<h3><img src="<?php echo MRKV_NOVA_PLUGIN_URL . '/assets/img/tuning-icon.svg'; ?>" alt="Shipment" title="Shipment"><?php echo __('Shipment', 'mrkv-nova-post'); ?></h3>
 					<p><?php echo __('Fill in the default shipping data for the shipment', 'mrkv-nova-post'); ?></p>
 					<hr class="mrkv-ua-ship__hr">
 					<div class="admin_ua_ship_morkva_settings_row">
