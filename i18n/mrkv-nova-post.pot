@@ -202,7 +202,7 @@ msgstr ""
 
 #. Name of the plugin
 #: classes/settings/class-mrkv-nova-menu.php:25
-msgid "Morkva Nova Post"
+msgid "morkva Nova Post Integration"
 msgstr ""
 
 #: templates/template-mrkv-nova-post-settings-page.php:211

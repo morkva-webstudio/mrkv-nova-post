@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name: Morkva Nova Post
+ * Plugin Name: morkva Nova Post Integration
  * Plugin URI: https://morkva.co.ua/
  * Description: Nova Post
  * Version: 0.4.1

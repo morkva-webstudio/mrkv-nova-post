@@ -1,4 +1,4 @@
-=== Morkva Nova Post ===
+=== morkva Nova Post Integration ===
 Contributors: bandido, dpmine
 Tags: nova post
 Requires at least: 5.4

@@ -216,8 +216,8 @@ msgstr "MORKVA"
 
 #. Name of the plugin
 #: classes/settings/class-mrkv-nova-menu.php:25
-msgid "Morkva Nova Post"
-msgstr "Morkva Nova Post"
+msgid "morkva Nova Post Integration"
+msgstr "morkva Nova Post Integration"
 
 #: templates/template-mrkv-nova-post-settings-page.php:211
 msgid "Netherlands"

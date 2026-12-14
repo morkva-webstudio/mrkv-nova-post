@@ -22,7 +22,7 @@ if (!class_exists('MRKV_NOVA_MENU'))
 		public function mrkv_nova_register_plugin_page()
 		{
 			# Add menu to WP
-	        add_menu_page(__('Nova Post Settings', 'mrkv-nova-post'), __('Morkva Nova Post', 'mrkv-nova-post'), 'manage_woocommerce', 'mrkv_nova_settings', array($this, 'mrkv_nova_plugin_page_content'), MRKV_NOVA_PLUGIN_URL . '/assets/img/mrkv_novapost.svg', 56);
+	        add_menu_page(__('Nova Post Settings', 'mrkv-nova-post'), __('morkva Nova Post Integration', 'mrkv-nova-post'), 'manage_woocommerce', 'mrkv_nova_settings', array($this, 'mrkv_nova_plugin_page_content'), MRKV_NOVA_PLUGIN_URL . '/assets/img/mrkv_novapost.svg', 56);
 		}
 
 		/**
