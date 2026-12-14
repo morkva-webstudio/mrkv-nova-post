@@ -2,7 +2,7 @@
 Contributors: bandido, dpmine
 Tags: nova post
 Requires at least: 5.4
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
 Stable tag: 0.4.1
 License: GPLv2
