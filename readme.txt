@@ -4,7 +4,7 @@ Tags: nova post
 Requires at least: 5.4
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 0.5.0
+Stable tag: 0.4.2
 License: GPLv2
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 Nova Post - European logistics company operating in Germany, Austria, Moldova, Latvia, Estonia, Lithuania, Poland, Romania, Slovakia, Czech Republic, Italy, Hungary, France (Finland and Netherlands soon).
@@ -47,6 +47,9 @@ Our plugin relies on [Nova Post API.](https://api.novapost.com/v.1.0/)
 2. Delivery method in checkout
 
 == Changelog ==
+
+= 0.4.2 =
+* [dev] перевірили сумісність з WordPress 7.2
 
 = 0.4.1 =
 * WP 6.9 - сумісний
