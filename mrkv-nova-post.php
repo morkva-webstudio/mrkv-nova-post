@@ -8,6 +8,7 @@
  * Text Domain: mrkv-nova-post
  * Domain Path: /i18n/
  * Tested up to: 7.1
+ * Requires PHP: 7.4
  * WC requires at least: 8.0
  * WC tested up to: 11.3
  * License: GPL v2 or later
